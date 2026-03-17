@@ -1,0 +1,12 @@
+From: Banco Seguro <alertas@bancoseguro.com>
+Return-Path: <promo@mailer-desconocido.ru>
+Reply-To: urgencias@soporte-reset.com
+Sender: rebotes@bulk-send.biz
+Message-ID: <campaign-101@tracking-click.net>
+Date: Tue, 25 Feb 2026 03:15:00 +0000
+Authentication-Results: filtro.universidad.es; spf=fail smtp.mailfrom=mailer-desconocido.ru; dkim=fail header.d=bancoseguro.com; dmarc=fail action=quarantine
+Received: from relay.fake (10.0.0.12)
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHk+Q29udGVuaWRvIGV4dGVybm8uPC9ib2R5PjwvaHRtbD4=

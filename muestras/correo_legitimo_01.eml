@@ -1,0 +1,11 @@
+From: Direccion Financiera <direccion.financiera@empresa.es>
+Return-Path: <notificaciones@empresa.es>
+Reply-To: direccion.financiera@empresa.es
+Sender: direccion.financiera@empresa.es
+Message-ID: <finanzas-001@empresa.es>
+Date: Mon, 17 Mar 2026 09:10:00 +0100
+Authentication-Results: mx.empresa.es; spf=pass smtp.mailfrom=empresa.es; dkim=pass header.d=empresa.es; dmarc=pass action=none
+Received: from mail.empresa.es (203.0.113.10)
+Content-Type: text/plain; charset="utf-8"
+
+Convocatoria de reunion interna del comite de direccion.

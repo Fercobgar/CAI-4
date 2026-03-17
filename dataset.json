@@ -1,0 +1,18 @@
+[
+  {
+    "label": false,
+    "path": "muestras/correo_legitimo_01.eml"
+  },
+  {
+    "label": false,
+    "path": "muestras/correo_legitimo_02.eml"
+  },
+  {
+    "label": true,
+    "path": "muestras/correo_phishing_01.eml"
+  },
+  {
+    "label": true,
+    "path": "muestras/correo_phishing_02.eml"
+  }
+]

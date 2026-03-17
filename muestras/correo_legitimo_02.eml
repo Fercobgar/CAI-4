@@ -1,0 +1,15 @@
+From: RRHH Corporativo <rrhh@empresa.es>
+Return-Path: <rrhh@empresa.es>
+Reply-To: rrhh@empresa.es
+Sender: rrhh@empresa.es
+Message-ID: <rrhh-002@empresa.es>
+Date: Mon, 17 Mar 2026 11:25:00 +0100
+Authentication-Results: mx.empresa.es; spf=pass smtp.mailfrom=empresa.es; dkim=pass header.d=empresa.es; dmarc=pass action=none
+Received: from smtp.empresa.es (198.51.100.24)
+Content-Type: multipart/alternative; boundary="b1"
+
+--b1
+Content-Type: text/plain; charset="utf-8"
+
+Actualizacion del calendario de formacion interna.
+--b1--

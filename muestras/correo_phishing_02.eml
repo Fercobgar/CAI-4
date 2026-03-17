@@ -1,0 +1,12 @@
+From: Microsoft 365 <seguridad@microsoft365-login.com>
+Return-Path: <avisos@mailer-protect.cn>
+Reply-To: soporte@revalidacion-acceso.net
+Sender: envios@bulk-mailer.org
+Message-ID: <msg-202@trackingnode.info>
+Date: Wed, 26 Feb 2026 01:40:00 +0000
+Authentication-Results: securemail.empresa.es; spf=softfail smtp.mailfrom=mailer-protect.cn; dkim=missing; dmarc=fail action=reject
+Received: from smtp-out.fake (192.168.10.5)
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHk+UmV2aXNlIHN1IGN1ZW50YS48L2JvZHk+PC9odG1sPg==
